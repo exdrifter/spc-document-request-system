@@ -7,11 +7,11 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-build
+node_modules/
 .env
-.env.local
+dist/
+build/
+.DS_Store
 
 # Editor directories and files
 .vscode/*
